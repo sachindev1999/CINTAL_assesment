@@ -105,30 +105,17 @@ clntal.com
 
 ### Step 3: create a notebook for a sample data
 
-[Uploading sample_data.ipynb…]()
+using sample data.ipynb 
+I created dummy orders.csv and event.json 
 
 
-```text
-Files/orders/orders.csv
-
-Files/events/events.jsonl
-```
-
----
-
-### Step 4: Create Notebooks
+### Step 4: Create Notebooks for a bronze layer
 
 Create the following notebooks:
 
-```text
-01_Bronze_Load
 
-02_Silver_Transform
 
-03_Gold_Transform
-```
 
-Copy the corresponding code into each notebook.
 
 ---
 
