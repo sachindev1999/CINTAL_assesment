@@ -1,1 +1,0 @@
-https://github.com/sachindev1999/CINTAL_assesment/blob/410b92789ad7f68a6ad40c022b291e02d229f1cf/Exercise/Exercise_1.md
