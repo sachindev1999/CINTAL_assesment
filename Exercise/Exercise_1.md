@@ -111,49 +111,10 @@ I created dummy orders.csv and event.json
 
 ### Step 4: Create Notebooks for a bronze layer
 
-Create the following notebooks:
+Functions:
+- adding meta data columns
 
-
-
-
-
----
-
-## Execution Order
-
-Run notebooks in the following sequence:
-
-### 1. Bronze Notebook
-
-```text
-01_Bronze_Load
-```
-
-Creates:
-
-```text
-bronze_orders
-
-bronze_events
-```
-
----
-
-### 2. Silver Notebook
-
-```text
-02_Silver_Transform
-```
-
-Creates:
-
-```text
-silver_orders
-
-silver_events
-
-silver_quarantine_orders
-```
+### 5. create a notebook for Silver Notebook
 
 Functions:
 
@@ -164,19 +125,7 @@ Functions:
 
 ---
 
-### 3. Gold Notebook
-
-```text
-03_Gold_Transform
-```
-
-Creates:
-
-```text
-gold_daily_revenue
-
-gold_top10_sku
-```
+### 3. creating a notebook for Gold Notebook
 
 Functions:
 
@@ -190,11 +139,14 @@ Functions:
 Create a Data Factory Pipeline and execute notebooks in sequence:
 
 ```text
-01_Bronze_Load
+sample_data.ipynb
         ↓
-02_Silver_Transform
+bronze_layer.ipynb
         ↓
-03_Gold_Transform
+silver_layer.ipynb
+        ↓
+gold_layer.ipynb
+
 ```
 
 Trigger Type:
@@ -328,6 +280,6 @@ gold_top10_sku
 
 ## Author
 
-Sachin D.
+Sachin
 
 Microsoft Fabric | PySpark | Data Engineering
